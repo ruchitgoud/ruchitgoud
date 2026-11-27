@@ -70,7 +70,6 @@
 |---|---|---|
 | **AI Sleep & Distraction Tracker** | Detects signs of drowsiness and distraction in real time using facial landmarks and eye movement. | Python · OpenCV · MediaPipe |
 | **TrackMySpend** | A local-first Android expense tracker with spending summaries and CSV import/export. | Kotlin · Jetpack Compose · Room |
-| **Plant Disease Identification** | Uses a deep learning model to identify plant diseases from leaf images through a web application. | Python · TensorFlow · Flask |
 
 <p align="center">
   <a href="https://github.com/ruchitgoud?tab=repositories">
