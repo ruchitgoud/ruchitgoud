@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.gif" width="100%" alt="Ruchit Goud — GitHub profile header" />
+<img src="assets/header.gif" width="100%" height="180" alt="Ruchit Goud — GitHub profile header" />
 
 <h2>Hi, I'm Ruchit Goud 👋</h2>
 
