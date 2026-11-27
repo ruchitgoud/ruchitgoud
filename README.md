@@ -1,141 +1,109 @@
 <div align="center">
 
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="40px">
-  Hi, I'm
-</h1>
+<img src="assets/header.gif" width="100%" alt="Ruchit Goud — GitHub profile header" />
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/wordmark?username=ruchitgoud&theme=aurora&label=Ruchit%20Goud" width="100%" alt="Animated 3D wordmark for Ruchit Goud" />
+<h2>Hi, I'm Ruchit Goud 👋</h2>
+
+<p>
+  <strong>Computer Science Student · AI & Machine Learning · Python Developer</strong>
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=1000&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Python+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+Solutions" />
+<p>
+  Building intelligent solutions with AI, one project at a time.
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/ruchit-goud/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ruchitgoudv@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/ruchitgoud"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 </div>
 
 ---
 
-# 🚀 About Me
+### 👨‍💻 About Me
 
-- Student Developer
-- Curious about Tech Stuff.
-- Gamer 
-
----
-
-# 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruchit-goud/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ruchitgoud)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruchitgoudv@gmail.com) 
+- 🎓 Computer Science student specializing in **Artificial Intelligence and Machine Learning**.
+- 🐍 Interested in Python, machine learning, and building practical AI-powered applications.
+- 🧠 Exploring **Generative AI, Large Language Models, RAG, and AI Agents**.
+- ☁️ Learning cloud technologies and how to bring intelligent applications into the real world.
+- 🎮 Outside of coding: gaming, technology, and exploring new gadgets.
 
 ---
 
-# 💻 Tech Stack
+### 🧰 Tech Stack
 
-### Languages
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=Kotlin&logoColor=white)
+
+**AI / Machine Learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Databases & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
 ---
 
-### AI & Machine Learning
+### 🌱 Currently Exploring
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv)
-
----
-
-### Web Development
-
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
+```text
+  Generative AI       ██████████  Learning & building
+  Large Language Models ██████████  Exploring
+  Retrieval-Augmented Generation  Deepening knowledge
+  AI Agents           Building workflows
+  Cloud Computing     Learning fundamentals
+  Multi-Agent Systems Exploring concepts
+```
 
 ---
 
-### Databases
+### 🚀 Featured Projects
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite)
-
----
-
-### Tools
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-
----
-
-### Let's Have Fun
-
-[![Playstation 5](https://img.shields.io/badge/Playstation%205-003791?style=for-the-badge&logo=playstation-5&logoColor=white)](https://psnprofiles.com/Ruchit_)
-
----
-
-## 🚀 AI & Cloud Learning Journey
-
-| # | 🧠 Technology / Field | Status |
-|:-:|:----------------------|:------:|
-| 01 | 🐍 Python | ✅ |
-| 02 | 🤖 Machine Learning | ✅ |
-| 03 | 🧠 Deep Learning | ✅ |
-| 04 | ✨ Generative AI | ✅ |
-| 05 | 💬 Large Language Models | ✅ |
-| 06 | 🔎 Retrieval-Augmented Generation (RAG) | ✅ |
-| 07 | 🤖 AI Agents | 🔄 |
-| 08 | ☁️ Cloud Computing | 🔄 |
-| 09 | 🔗 APIs & AI Integration | 🔄 |
-| 10 | 🕸️ Multi-Agent Systems | ⏳ |
-
----
-
-# 🚀 Featured Projects
-
-| 🤖 Project | 📝 Description | 🛠️ Technologies |
-|:-----------|:---------------|:-----------------|
-| **AI Sleep & Distraction Tracker** | Real-time drowsiness and distraction detection using facial landmarks and iris movement. | `Python` `OpenCV` `MediaPipe` |
-| **Android Productivity Apps** | Java-based Android applications focused on clean UI and practical productivity workflows. | `Java` `Kotlin` `HTML` |
-
-<br>
+| Project | What it does | Built with |
+|---|---|---|
+| **AI Sleep & Distraction Tracker** | Detects signs of drowsiness and distraction in real time using facial landmarks and eye movement. | Python · OpenCV · MediaPipe |
+| **TrackMySpend** | A local-first Android expense tracker with spending summaries and CSV import/export. | Kotlin · Jetpack Compose · Room |
+| **Plant Disease Identification** | Uses a deep learning model to identify plant diseases from leaf images through a web application. | Python · TensorFlow · Flask |
 
 <p align="center">
   <a href="https://github.com/ruchitgoud?tab=repositories">
-    <img src="https://img.shields.io/badge/_Explore_My_Repositories-00C6FF?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Explore%20all%20repositories-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
   </a>
 </p>
 
 ---
 
-# 📈 GitHub Stats
+### 📊 GitHub Overview
 
-<p align="center">
-<img src="https://github-readme-stats-fast.vercel.app/api/streak?username=ruchitgoud&theme=tokyonight"/>
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ruchitgoud&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Ruchit's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruchitgoud&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=ruchitgoud&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
 
 ---
 
-# 🐍 Contribution Blocks
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-          srcset="https://www.gitskins.com/showcase/space-shooter.gif" />
-  <img src="https://www.gitskins.com/showcase/space-shooter.gif"/>
-</picture>
-</div>
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=180&section=footer&text=⭐%20Building%20intelligent%20solutions%20with%20AI,%20One%20project%20at%20a%20time.&fontSize=18&fontColor=FFFFFF&fontAlignY=70"/>
+### 💡 Build. Learn. Improve.
+
+*build calm. learn deeply. create boldly.*
 
 </div>
-
