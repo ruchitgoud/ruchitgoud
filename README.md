@@ -6,13 +6,13 @@
 
 
 <a href="https://linkedin.com/in/ruchit-goud">
-  <img src="assets/linkedin.gif" height="48" alt="LinkedIn"/>
+  <img src="assets/linkedin.svg" height="48" alt="LinkedIn"/>
 </a>
 <a href="mailto:ruchitgoudv@gmail.com">
-  <img src="assets/email.gif" height="48" alt="Email"/>
+  <img src="assets/email.svg" height="48" alt="Email"/>
 </a>
 <a href="https://github.com/ruchitgoud">
-  <img src="assets/github.gif" height="48" alt="GitHub"/>
+  <img src="assets/github.svg" height="48" alt="GitHub"/>
 </a>
 
 </div>
