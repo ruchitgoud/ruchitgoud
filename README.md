@@ -4,13 +4,7 @@
 
 <h2>Hi, I'm Ruchit Goud 👋</h2>
 
-<p>
-  <strong>Computer Science Student · AI & Machine Learning · Python Developer</strong>
-</p>
 
-<p>
-  Building intelligent solutions with AI, one project at a time.
-</p>
 
 <p>
   <a href="https://www.linkedin.com/in/ruchit-goud/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -39,38 +33,22 @@ $ ls hobbies/
 
 ## `~/tech-stack`
 
+
 **Languages**
 
 ![Languages](https://skillicons.dev/icons?i=html,js,java,c,python,kotlin&perline=3) 
 
-**Machine Learning**
+**AI & Machine Learning**
+
+<img src="assets/claude-code.svg" width="48" height="48" /> <img src="assets/anti-gravity.svg" width="48" height="48" />
 
 ![ML](https://skillicons.dev/icons?i=opencv,tensorflow)
 
-**Database**
-
-![Database](https://skillicons.dev/icons?i=mysql,sqlite)
-
 **Tools**
 
-![Tools](https://skillicons.dev/icons?i=github,vscode,androidstudio)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux,windows&perline=3)
 
 ----
-
-### 🌱 Currently Exploring
-
-```text
-  Generative AI          Learning & building
-  Large Language Models  Exploring
-  Retrieval-Augmented Generation  Deepening knowledge
-  AI Agents              Building workflows
-  Cloud Computing        Learning fundamentals
-  Multi-Agent Systems    Exploring concepts
-```
-
----
 
 ### 🚀 Featured Projects
 
