@@ -34,10 +34,11 @@ $ ls hobbies/
 > When I'm not coding / you'll find me gaming or exploring new tech.
 ```
 
+<br/>
+
 <!-- ═══════════════ STACK ═══════════════ -->
 
 ## `~/tech-stack`
-
 
 **Languages**
 
@@ -45,14 +46,18 @@ $ ls hobbies/
 
 **AI & Machine Learning**
 
-<img src="assets/claude-code.svg" width="48" height="48" /> <img src="assets/anti-gravity.svg" width="48" height="48" />
-
+<img src="assets/icons/claude-code.svg" width="48" height="48" /> <img src="assets/icons/anti-gravity.svg" width="48" height="48" />
 ![ML](https://skillicons.dev/icons?i=opencv,tensorflow)
 
 **Tools**
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux,windows&perline=3)
 
+**Fun Time**
+
+[![PlayStation](https://img.shields.io/badge/PlayStation-003791.svg?logo=playstation&logoColor=white)](https://psnprofiles.com/Ruchit_)
+
+<br/>
 <!-- ═══════════════ PROJECTS ═══════════════ -->
 
 ## `~/Featured Projects`
@@ -88,6 +93,7 @@ $ ls hobbies/
   </a>
 </p>
 
+<br/>
 <!-- ═══════════════ STATS ═══════════════ -->
 
 ## `~/stats`
