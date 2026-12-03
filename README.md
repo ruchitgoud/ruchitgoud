@@ -68,11 +68,10 @@ $ ls hobbies/
 
 ---
 
-### 📊 GitHub Overview
+## `~/stats`
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ruchitgoud&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Ruchit's GitHub stats" />
-  <img width="80%" src="https://streak-stats.demolab.com?user=ruchitgoud&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=ruchitgoud&theme=midnight-purple&hide_border=true" />
 </div>
 
 ---
