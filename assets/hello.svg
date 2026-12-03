@@ -1,25 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" role="img" aria-label="Animated Apple Hello Script Logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" role="img" aria-label="Animated Apple Hello Script Logo on GitHub Ash Background">
   <defs>
     
+    <linearGradient id="github-ash-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#24292F" />
+      <stop offset="55%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    
     <filter id="hello-glow" x="-15%" y="-20%" width="130%" height="140%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.12" />
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#FFFFFF" flood-opacity="0.22" />
     </filter>
   </defs>
 
   <style>
     .hello-bg {
-      fill: #FFFFFF;
+      fill: url(#github-ash-grad);
+      stroke: #30363D;
+      stroke-width: 1.5;
     }
 
-    /* Apple-style cursive handwriting stroke */
+    /* Crisp White Apple-style Cursive Stroke */
     .hello-stroke {
       fill: none;
-      stroke: #1D1D1F;
+      stroke: #FFFFFF;
       stroke-width: 15;
       stroke-linecap: round;
       stroke-linejoin: round;
       filter: url(#hello-glow);
-      /* Total path length ~ 2350 */
       stroke-dasharray: 2400;
       stroke-dashoffset: 2400;
       animation: writeHello 3.2s cubic-bezier(0.37, 0, 0.22, 1) 0.25s forwards;
@@ -29,12 +37,6 @@
     .hello-group {
       transform-origin: 410px 155px;
       animation: settlePulse 0.8s cubic-bezier(0.22, 1, 0.36, 1) 3.2s forwards;
-    }
-
-    /* Replay on hover */
-    svg:hover .hello-stroke {
-      animation: none;
-      stroke-dashoffset: 0;
     }
 
     @keyframes writeHello {
@@ -65,7 +67,7 @@
   </style>
 
   
-  <rect class="hello-bg" x="0" y="0" width="820" height="310" rx="20" />
+  <rect class="hello-bg" x="1" y="1" width="818" height="308" rx="20" />
 
   
   <g class="hello-group">
