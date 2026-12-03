@@ -2,10 +2,10 @@
 
 <div align="center">
 <img src="assets/header.gif" width="100%" height="180" alt="Ruchit Goud — GitHub profile header" />
-<img src="assets/hello.svg" width="40%" height="120" alt="Ruchit Goud — GitHub profile header" />
+<img src="assets/hello.svg" width="40%" height="120" alt="Ruchit Goud — GitHub profile header" /> 
+<img src="assets/name.svg" width="100%" height="160" alt="Ruchit Goud — GitHub profile header" />
 
-<h2> I'm Ruchit Goud</h2>
-
+---
 
 <a href="https://linkedin.com/in/ruchit-goud">
   <img src="assets/linkedin.svg" height="48" alt="LinkedIn"/>
@@ -18,6 +18,8 @@
 </a>
 
 </div>
+
+---
 
 <!-- ═══════════════ ABOUT ═══════════════ -->
 
@@ -57,15 +59,16 @@ $ ls hobbies/
 
 [![PlayStation](https://img.shields.io/badge/PlayStation-003791.svg?logo=playstation&logoColor=white)](https://psnprofiles.com/Ruchit_)
 
-<br/>
+---
 <!-- ═══════════════ PROJECTS ═══════════════ -->
+<br/>
 
 ## `~/Featured Projects`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>😴 AI Sleep & Distraction Tracker</h3>
+      <h3>AI Sleep & Distraction Tracker</h3>
       <p>Real-time drowsiness and distraction detection using facial landmarks and eye-movement analysis.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -75,7 +78,7 @@ $ ls hobbies/
       <a href="https://github.com/ruchitgoud/AI-Sleep-Tracker"><b>View project →</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>💸 TrackMySpend</h3>
+      <h3>TrackMySpend</h3>
       <p>Local-first Android expense tracker with spending summaries and CSV import/export.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -93,6 +96,8 @@ $ ls hobbies/
   </a>
 </p>
 
+---
+
 <br/>
 <!-- ═══════════════ STATS ═══════════════ -->
 
@@ -102,12 +107,16 @@ $ ls hobbies/
   <img width="70%" src="https://streak-stats.demolab.com?user=ruchitgoud&theme=midnight-purple&hide_border=true" />
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+</picture>
+
 ---
 
 <div align="center">
-
-### 💡 Build. Learn. Improve.
-
-*build calm. learn deeply. create boldly.*
-
+<h6> build calm. learn deeply. create boldly. </h6>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,20,24&height=3&section=header" width="100%" />
