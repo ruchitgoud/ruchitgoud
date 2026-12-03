@@ -1,5 +1,6 @@
-<div align="center">
+<!-- ═══════════════ HEADER ═══════════════ -->
 
+<div align="center">
 <img src="assets/header.gif" width="100%" height="180" alt="Ruchit Goud — GitHub profile header" />
 <img src="assets/hello.svg" width="40%" height="120" alt="Ruchit Goud — GitHub profile header" />
 
@@ -18,7 +19,7 @@
 
 </div>
 
----
+<!-- ═══════════════ ABOUT ═══════════════ -->
 
 ## `~/about`
 
@@ -33,7 +34,7 @@ $ ls hobbies/
 > When I'm not coding / you'll find me gaming or exploring new tech.
 ```
 
----
+<!-- ═══════════════ STACK ═══════════════ -->
 
 ## `~/tech-stack`
 
@@ -52,14 +53,34 @@ $ ls hobbies/
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux,windows&perline=3)
 
-----
+<!-- ═══════════════ PROJECTS ═══════════════ -->
 
-### 🚀 Featured Projects
+## `~/Featured Projects`
 
-| Project | What it does | Built with |
-|---|---|---|
-| **AI Sleep & Distraction Tracker** | Detects signs of drowsiness and distraction in real time using facial landmarks and eye movement. | Python · OpenCV · MediaPipe |
-| **TrackMySpend** | A local-first Android expense tracker with spending summaries and CSV import/export. | Kotlin · Jetpack Compose · Room |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>😴 AI Sleep & Distraction Tracker</h3>
+      <p>Real-time drowsiness and distraction detection using facial landmarks and eye-movement analysis.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe" />
+      </p>
+      <a href="https://github.com/ruchitgoud/AI-Sleep-Tracker"><b>View project →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💸 TrackMySpend</h3>
+      <p>Local-first Android expense tracker with spending summaries and CSV import/export.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+        <img src="https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Room" />
+      </p>
+      <a href="https://github.com/ruchitgoud/TrackMySpend"><b>View project →</b></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/ruchitgoud?tab=repositories">
@@ -67,7 +88,7 @@ $ ls hobbies/
   </a>
 </p>
 
----
+<!-- ═══════════════ STATS ═══════════════ -->
 
 ## `~/stats`
 
