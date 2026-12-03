@@ -2,8 +2,21 @@
 
 <div align="center">
 <img src="assets/header.gif" width="100%" height="180" alt="Ruchit Goud — GitHub profile header" />
-<img src="assets/hello.svg" width="40%" height="120" alt="Ruchit Goud — GitHub profile header" /> 
-<img src="assets/name.svg" width="100%" height="160" alt="Ruchit Goud — GitHub profile header" />
+<!-- <img src="assets/hello.svg" width="40%" height="120" alt="Ruchit Goud — GitHub profile header" /> 
+<img src="assets/name.svg" width="100%" height="160" alt="Ruchit Goud — GitHub profile header" /> -->
+
+<table>
+  <tr>
+    <td width="40%" align="center" style="border: none;">
+      <div align="center">
+      <img src="assets/hello.svg" width="80%" height="120" alt="Hello" />
+      </div>
+    </td>
+    <td width="60%" align="center" style="border: none;">
+      <img src="assets/name.svg" width="100%" height="120" alt="Ruchit Goud" />
+    </td>
+  </tr>
+</table>
 
 ---
 
