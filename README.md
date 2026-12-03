@@ -5,12 +5,15 @@
 <h2>Hi, I'm Ruchit Goud 👋</h2>
 
 
-
-<p>
-  <a href="https://www.linkedin.com/in/ruchit-goud/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ruchitgoudv@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/ruchitgoud"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+<a href="https://linkedin.com/in/ruchit-goud">
+  <img src="assets/linkedin.gif" height="48" alt="LinkedIn"/>
+</a>
+<a href="mailto:ruchitgoudv@gmail.com">
+  <img src="assets/email.gif" height="48" alt="Email"/>
+</a>
+<a href="https://github.com/ruchitgoud">
+  <img src="assets/github.gif" height="48" alt="GitHub"/>
+</a>
 
 </div>
 
