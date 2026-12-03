@@ -22,34 +22,42 @@
 
 ---
 
-### 👨‍💻 About Me
+## `~/about`
 
-- 🎓 Computer Science student specializing in **Artificial Intelligence and Machine Learning**.
-- 🐍 Interested in Python, machine learning, and building practical AI-powered applications.
-- 🧠 Exploring **Generative AI, Large Language Models, RAG, and AI Agents**.
-- ☁️ Learning cloud technologies and how to bring intelligent applications into the real world.
-- 🎮 Outside of coding: gaming, technology, and exploring new gadgets.
+```bash
+$ whoami
+> CS student in AI & Machine Learning
 
----
+$ cat passion.txt
+> Building practical AI apps with Python and agents
 
-### 🧰 Tech Stack
-
-<p align="center">
-  <strong>Languages</strong><br/>
-  <img src="https://skillicons.dev/icons?i=python,kotlin,java,c&theme=dark" alt="Python, Kotlin, Java, and C icons" />
-</p>
-
-<p align="center">
-  <strong>AI / Machine Learning</strong><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" alt="TensorFlow and OpenCV icons" />
-</p>
-
-<p align="center">
-  <strong>Databases & Tools</strong><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,androidstudio&theme=dark" alt="MySQL, SQLite, Git, GitHub, VS Code, and Android Studio icons" />
-</p>
+$ ls hobbies/
+> When I'm not coding / you'll find me gaming or exploring new tech.
+```
 
 ---
+
+## `~/tech-stack`
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=html,js,java,c,python,kotlin&perline=3) 
+
+**Machine Learning**
+
+![ML](https://skillicons.dev/icons?i=opencv,tensorflow)
+
+**Database**
+
+![Database](https://skillicons.dev/icons?i=mysql,sqlite)
+
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=github,vscode,androidstudio)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+----
 
 ### 🌱 Currently Exploring
 
