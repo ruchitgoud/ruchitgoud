@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" role="img" aria-label="Animated Apple Hello Script Logo">
+  <defs>
+    
+    <filter id="hello-glow" x="-15%" y="-20%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.12" />
+    </filter>
+  </defs>
+
+  <style>
+    .hello-bg {
+      fill: #FFFFFF;
+    }
+
+    /* Apple-style cursive handwriting stroke */
+    .hello-stroke {
+      fill: none;
+      stroke: #1D1D1F;
+      stroke-width: 15;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: url(#hello-glow);
+      /* Total path length ~ 2350 */
+      stroke-dasharray: 2400;
+      stroke-dashoffset: 2400;
+      animation: writeHello 3.2s cubic-bezier(0.37, 0, 0.22, 1) 0.25s forwards;
+    }
+
+    /* Subtle breathing scale after writing completes */
+    .hello-group {
+      transform-origin: 410px 155px;
+      animation: settlePulse 0.8s cubic-bezier(0.22, 1, 0.36, 1) 3.2s forwards;
+    }
+
+    /* Replay on hover */
+    svg:hover .hello-stroke {
+      animation: none;
+      stroke-dashoffset: 0;
+    }
+
+    @keyframes writeHello {
+      0% {
+        stroke-dashoffset: 2400;
+        opacity: 0.4;
+      }
+      8% {
+        opacity: 1;
+      }
+      100% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+      }
+    }
+
+    @keyframes settlePulse {
+      0% {
+        transform: scale(1);
+      }
+      45% {
+        transform: scale(1.022);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+  </style>
+
+  
+  <rect class="hello-bg" x="0" y="0" width="820" height="310" rx="20" />
+
+  
+  <g class="hello-group">
+    <path class="hello-stroke" d="M 92 206
+         C 138 176, 206 106, 216 58
+         C 222 32, 202 22, 186 44
+         C 164 76, 146 168, 140 226
+         C 146 184, 174 142, 204 142
+         C 228 142, 232 166, 228 194
+         C 225 215, 238 228, 262 226
+         C 292 223, 326 196, 336 168
+         C 344 147, 328 134, 308 144
+         C 284 156, 276 194, 294 216
+         C 312 234, 352 226, 384 194
+         C 418 158, 456 96, 464 56
+         C 469 32, 450 24, 434 46
+         C 412 78, 396 166, 404 206
+         C 410 230, 436 232, 464 206
+         C 496 174, 536 102, 544 58
+         C 549 32, 530 24, 514 46
+         C 492 78, 476 166, 484 206
+         C 490 230, 518 232, 548 202
+         C 566 184, 582 162, 594 152
+         C 574 174, 574 214, 602 226
+         C 630 236, 666 212, 672 180
+         C 678 150, 654 134, 626 142
+         C 602 149, 596 172, 616 186
+         C 640 202, 694 196, 738 172" />
+  </g>
+</svg>
